@@ -2,6 +2,7 @@
 *.egg-info
 data
 results
+*m51
 *.log
 *.last
 *false

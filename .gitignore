@@ -6,5 +6,6 @@ results
 *.log
 *.last
 *false
+*.pbs
 
 

@@ -1,0 +1,44 @@
+Script started on 2024-05-17 18:09:27+10:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="156" LINES="20"]
+flatpak: /pkg/linux/anaconda-20210218/anaconda3/lib/libuuid.so.1: no version information available (required by /lib64/libappstream-glib.so.8)
+flatpak: symbol lookup error: /lib64/libostree-1.so.1: undefined symbol: g_uri_get_fragment
+ls]0;takafumi@misfit:/priv/avatar/takafumi/uv_flow[?2004h(base) ]633;A(base) [takafumi@misfit uv_flow]$ ]633;Bls
+[?2004lcasa-20240511-135832.log  [0m[01;34mdata[0m  [01;34mdocs[0m  environment.yml  [01;35moutput.png[0m  README.md  [01;34mresults[0m  [01;34mscripts[0m  setup.py  [01;34msrc[0m  [01;34mtests[0m  typescript
+]0;takafumi@misfit:/priv/avatar/takafumi/uv_flow[?2004h(base) ]633;A(base) [takafumi@misfit uv_flow]$ ]633;Bls
+[?2004lcasa-20240511-135832.log  [0m[01;34mdata[0m  [01;34mdocs[0m  environment.yml  [01;35moutput.png[0m  README.md  [01;34mresults[0m  [01;34mscripts[0m  setup.py  [01;34msrc[0m  [01;34mtests[0m  typescript
+]0;takafumi@misfit:/priv/avatar/takafumi/uv_flow[?2004h(base) ]633;A(base) [takafumi@misfit uv_flow]$ ]633;Bcd [K[K[Kcd scripts
+[?2004l]0;takafumi@misfit:/priv/avatar/takafumi/uv_flow/scripts[?2004h(base) ]633;A(base) [takafumi@misfit scripts]$ ]633;Bls
+[?2004lcasa-20240511-135938.log  run_flow_pbs.py                    saved_model_real_4000_200               [0m[01;34msim[0m
+[01;34mcheckpoints_2[0m             saved_model_imag_4000_200          saved_model_real_nind200_Matern32       simalma.last
+[01;34mm51[0m                       saved_model_imag_nind200_Matern32  saved_model_real_nind200_Matern52       simalma_m51.py
+[01;34mm51_600s[0m                  saved_model_imag_nind200_Matern52  saved_model_real_nind200_RBF            temp_job.pbs
+M51ha.fits                saved_model_imag_nind200_RBF       saved_model_real_nind300_Matern32       [01;34mtrash[0m
+[01;34mOutMS.ms[0m                  saved_model_imag_nind300_Matern32  saved_model_real_nind300_Matern52       uv_flow_imaging.ipynb
+[01;34mpbslogs[0m                   saved_model_imag_nind300_Matern52  saved_model_real_nind300_RBF            uv_flow.ipynb
+README.md                 saved_model_imag_nind300_RBF       saved_model_real_nsamp4000_nind200_RBF  uv_flow.py
+]0;takafumi@misfit:/priv/avatar/takafumi/uv_flow/scripts[?2004h(base) ]633;A(base) [takafumi@misfit scripts]$ ]633;Bcd m4[K51
+[?2004l]0;takafumi@misfit:/priv/avatar/takafumi/uv_flow/scripts/m51[?2004h(base) ]633;A(base) [takafumi@misfit m51]$ ]633;Bls
+[?2004llistobs.last                          [0m[01;34mm51.alma.cycle8.3.noisy.image[0m        [01;34mm51.alma.cycle8.3.noisy.pb[0m           [01;34mm51.alma.cycle8.3.quick.psf[0m
+[01;34mm51.alma.cycle8.3.ms[0m                  [01;34mm51.alma.cycle8.3.noisy.image.flat[0m   [01;34mm51.alma.cycle8.3.noisy.psf[0m          [01;34mm51.alma.cycle8.3.skymodel[0m
+[01;35mm51.alma.cycle8.3.noisy.analysis.png[0m  [01;34mm51.alma.cycle8.3.noisy.image.pbcor[0m  [01;34mm51.alma.cycle8.3.noisy.residual[0m     [01;34mm51.alma.cycle8.3.skymodel.flat[0m
+[01;34mm51.alma.cycle8.3.noisy.diff[0m          [01;35mm51.alma.cycle8.3.noisy.image.png[0m    [01;34mm51.alma.cycle8.3.noisy.sumwt[0m        [01;34mm51.alma.cycle8.3.skymodel.flat.regrid[0m
+[01;34mm51.alma.cycle8.3.noisy.fidelity[0m      [01;34mm51.alma.cycle8.3.noisy.model[0m        m51.alma.cycle8.3.noisy.tclean.last  [01;34mm51.alma.cycle8.3.skymodel.flat.regrid.conv[0m
+[01;34mm51.alma.cycle8.3.noisy.grid.ms[0m       [01;34mm51.alma.cycle8.3.noisy.ms[0m           [01;35mm51.alma.cycle8.3.observe.png[0m        [01;35mm51.alma.cycle8.3.skymodel.png[0m
+m51.alma.cycle8.3.noisy.grid.ms.list  m51.alma.cycle8.3.noisy.ms.list      m51.alma.cycle8.3.ptg.txt            m51.simalma.report.txt
+]0;takafumi@misfit:/priv/avatar/takafumi/uv_flow/scripts/m51[?2004h(base) ]633;A(base) [takafumi@misfit m51]$ ]633;B[7mm51.alma.cycle8.3.noisy.grid.ms[27mm51.alma.cycle8.3.noisy.grid.msrm51.alma.cycle8.3.noisy.grid.ms[Cm51.alma.cycle8.3.noisy.grid.ms m51.alma.cycle8.3.noisy.grid.ms-m51.alma.cycle8.3.noisy.grid.msrm51.alma.cycle8.3.noisy.grid.msfm51.alma.cycle8.3.noisy.grid.ms m51.alma.cycle8.3.noisy.grid.ms
+[?2004lrm: cannot remove 'm51.alma.cycle8.3.noisy.grid.ms/SPECTRAL_WINDOW/.nfs000001360418dbd300000036': Device or resource busy
+rm: cannot remove 'm51.alma.cycle8.3.noisy.grid.ms/SPECTRAL_WINDOW/.nfs000001360418dbd400000037': Device or resource busy
+rm: cannot remove 'm51.alma.cycle8.3.noisy.grid.ms/SPECTRAL_WINDOW/.nfs000001360418dbd500000038': Device or resource busy
+rm: cannot remove 'm51.alma.cycle8.3.noisy.grid.ms/.nfs00000131007a2bce0000002c': Device or resource busy
+rm: cannot remove 'm51.alma.cycle8.3.noisy.grid.ms/.nfs00000131007a2bcf0000002d': Device or resource busy
+rm: cannot remove 'm51.alma.cycle8.3.noisy.grid.ms/.nfs00000131007a2bd00000002e': Device or resource busy
+rm: cannot remove 'm51.alma.cycle8.3.noisy.grid.ms/.nfs00000131007a2bd30000002f': Device or resource busy
+rm: cannot remove 'm51.alma.cycle8.3.noisy.grid.ms/.nfs00000131007a2bd800000030': Device or resource busy
+rm: cannot remove 'm51.alma.cycle8.3.noisy.grid.ms/.nfs00000131007a2bda00000031': Device or resource busy
+rm: cannot remove 'm51.alma.cycle8.3.noisy.grid.ms/.nfs00000131007a2bdc00000032': Device or resource busy
+rm: cannot remove 'm51.alma.cycle8.3.noisy.grid.ms/.nfs00000131007a2bdd00000033': Device or resource busy
+rm: cannot remove 'm51.alma.cycle8.3.noisy.grid.ms/.nfs00000131007a2bde00000034': Device or resource busy
+rm: cannot remove 'm51.alma.cycle8.3.noisy.grid.ms/.nfs00000131007a2bdf00000035': Device or resource busy
+]0;takafumi@misfit:/priv/avatar/takafumi/uv_flow/scripts/m51[?2004h(base) ]633;A(base) [takafumi@misfit m51]$ ]633;Brm -rf m51.alma.cycle8.3.noisy.grid.ms[Kexit
+[?2004lexit
+
+Script done on 2024-05-17 18:10:01+10:00 [COMMAND_EXIT_CODE="1"]

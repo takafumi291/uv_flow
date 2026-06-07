@@ -6,7 +6,8 @@ import os
 default("simalma")
 # Our project name will be "m51", and all simulation products will be placed in a subdirectory "m51/"
 #os.system('curl https://casaguides.nrao.edu/images/3/3f/M51ha.fits.txt -f -o M51ha.fits')
-simalma(project="m51",
+tobs="600s"
+simalma(project=f"m51_{tobs}",
     overwrite = True, # Model sky = Halpha image of M51 
     skymodel = "M51ha.fits", # Set model image parameters:
     indirection = "J2000 23h59m59.96s -34d59m59.50s",
@@ -15,9 +16,9 @@ simalma(project="m51",
     incenter = "330.076GHz",
     inwidth = "50MHz",
     antennalist = ["alma.cycle8.3.cfg"],
-    totaltime = "1800s",
+    totaltime = tobs,
     pwv=0.6,
     mapsize = "0.1arcmin",
-    #image = False,
+    image = False,
     dryrun = False)
 

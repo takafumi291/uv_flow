@@ -1,7 +1,6 @@
 ## uv_flow
 
-A machine learns visibility. Sparse variational Gaussian process (SVGP)
-compression of radio-interferometric visibilities. See Tsukui+26 
+A machine learns interferometric visibility. Compression of interferometric visibility data using Sparse variational Gaussian process (SVGP) See Tsukui+26 
 
 
 ## Confirmed environment
@@ -24,7 +23,7 @@ successfully.
 | python-casacore | 3.7.1 |
 
 ## Mock ALMA observation
-You can generate same mock observation by running simalma_*.py files
+You can generate same mock observations by running simalma_*.py files based on M51 data
 
 ## Running
 

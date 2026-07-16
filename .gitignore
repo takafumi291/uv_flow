@@ -9,8 +9,12 @@ results
 *.pbs
 scripts/run_flow_pbs.py
 scripts/OutMS.ms/
-scripts/m51_600s/
+scripts/m51_large*
 scripts/pbslogs/
-
-
+CLAUDE.md
+**/CLAUDE.md
+.claude/
+.claude*/
+.claud*
+saved_model_svgp*
 

@@ -24,11 +24,12 @@ successfully.
 
 ## Mock ALMA observation
 You can generate same mock observations by running simalma_*.py files based on M51 data
+Filenames mean x times low S/N and x times longer integration etc.
 
 ## Running
 
 Train one SVGP per visibility part (real and imaginary are modelled
-independently — see `CLAUDE.md`, design decision #2), e.g.:
+independently, e.g.:
 
 ```bash
 cd scripts
@@ -69,3 +70,6 @@ Output is written to
 | `--n_epochs` | `100` | How many times on average the model see each data. Total steps = `n_epochs * N / batch_size`. |
 | `--dtype` | `float64` | Training precision — `float32` or `float64`. `float32` may need a smaller learning rate because of gradient noise. |
 
+## Loading results
+
+See `scripts/uv_flow_imaging_casacore_*.ipynb` for an example of loading a trained model (`pickle.load`) and gridding predictions back to an image.

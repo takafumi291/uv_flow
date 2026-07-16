@@ -29,7 +29,7 @@ Filenames mean x times low S/N and x times longer integration etc.
 ## Running
 
 Train one SVGP per visibility part (real and imaginary are modelled
-independently, e.g.:
+independently) e.g.:
 
 ```bash
 cd scripts

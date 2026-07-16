@@ -1,6 +1,6 @@
 ## uv_flow
 
-A machine learns interferometric visibility. Compression of interferometric visibility data using Sparse variational Gaussian process (SVGP) See Tsukui+26 
+A machine learns interferometric visibility. Compression of interferometric visibility data using Sparse Variational Gaussian Processes (SVGP) See Tsukui+26 
 
 
 ## Confirmed environment
